@@ -1,16 +1,16 @@
-## Hi there 👋
+# hi, i'm bulka, indie game developer and programmer focused on 2d game mechanics and unique game feel.
+currently building games in **Godot Engine** (previously GameMaker Studio 2). 
+i make games in Plumbeer - an indie studio hosted by me(3 members currently).
 
-<!--
-**bulkasmakom251/bulkasmakom251** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## my active projects
+- **Gun Trials** *(currently main project)* — a linear, story-driven 2D run-and-gun game about guns, cash, knifes and gods.
+  *status:* active development (month 2).  
+  *my role:* gameplay programming, room designing, and hosting this project.
 
-Here are some ideas to get you started:
+- **SMAshIe** *(Working Title)* — an experimental 2D fighting game built around a single used bar for all the game mechanics.
+  *status:* prototyping, currently about 30% demo finished.
+  *my role:* core mechanic design and combat system prototype, also some sprites and music.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### my tools
+- **engines:** Godot Engine (GDScript), GameMaker Studio 2 (GML)
+- **audio & media:** FL Studio, CapCut, Aseprite, Krita
