@@ -3,7 +3,7 @@
 </p>
 
 
-# hi, i'm bulka, indie game developer and programmer focused on 2d game mechanics and unique game feel.
+# hi, i'm bulka, indie game developer and programmer focused on 2d game mechanics.
 currently building games in **Godot Engine** (previously GameMaker Studio 2). 
 i'm the founder and developer at Plumbeer, an independent game studio currently consisting of 3 members.
 
