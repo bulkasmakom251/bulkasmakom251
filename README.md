@@ -12,7 +12,7 @@ i'm the founder and developer at Plumbeer, an independent game studio currently 
   *status:* active development (month 2).  
   *my role:* gameplay programming, room designing, and hosting this project.
 
-- **SMAshIe** *(Working Title)* - an experimental 2D fighting game built around a single used bar for all the game mechanics.
+- **SMAshIe** *(working title)* - an experimental 2D fighting game built around a single used bar for all the game mechanics.
   *status:* prototyping, currently about 30% demo finished.
   *my role:* core mechanic design and combat system prototype, also some sprites and music.
 
