@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="photo_5314312341748916696_w.jpg" width="100%" alt="Plumbeer banner">
+</p>
+
+
 # hi, i'm bulka, indie game developer and programmer focused on 2d game mechanics and unique game feel.
 currently building games in **Godot Engine** (previously GameMaker Studio 2). 
 i'm the founder and developer at Plumbeer, an independent game studio currently consisting of 3 members.
